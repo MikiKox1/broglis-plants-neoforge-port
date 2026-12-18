@@ -7,7 +7,7 @@ modId="broglisplants"
 version="${mod_version}"
 displayName="Broglis Plants (Unofficial NeoForge Port)"
 authors="Brogli; unofficial port maintained by MikiKox1"
-credits="Original mod and assets by Brogli. Port developed with substantial AI assistance."
+credits="Original mod and assets by Brogli. NeoForge port maintained by MikiKox1."
 displayURL="https://github.com/MikiKox1/broglis-plants-neoforge-port"
 description='''Adds weird and wonderful plants to Minecraft. Unofficial NeoForge port for Minecraft 26.1.2, preserving original content and biome/soil compatibility.'''
 
