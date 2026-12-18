@@ -1,0 +1,2 @@
+# Preserve verified upstream resource bytes and reproducible source archives on every checkout.
+* -text

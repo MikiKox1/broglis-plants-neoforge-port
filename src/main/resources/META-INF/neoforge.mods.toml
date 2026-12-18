@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="broglisplants"
+version="${mod_version}"
+displayName="Broglis Plants (Unofficial NeoForge Port)"
+authors="Brogli; unofficial port maintained by MikiKox1"
+credits="Original mod and assets by Brogli. Port developed with substantial AI assistance."
+displayURL="https://github.com/MikiKox1/broglis-plants-neoforge-port"
+description='''Adds weird and wonderful plants to Minecraft. Unofficial NeoForge port for Minecraft 1.21.1, preserving original content and adding biome-tag compatibility.'''
+
+[[dependencies.broglisplants]]
+modId="neoforge"
+type="required"
+versionRange="[${neo_min_version},)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.broglisplants]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.broglisplants]]
+modId="geckolib"
+type="required"
+versionRange="[${geckolib_version},5)"
+ordering="AFTER"
+side="BOTH"
