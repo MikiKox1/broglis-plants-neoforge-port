@@ -1,0 +1,12 @@
+Broglis Plants: original mod and assets by Brogli (broglii).
+Unofficial NeoForge port maintained by MikiKox1, with AI assistance.
+Upstream: Broglis Plants 1.2 for Minecraft 1.20.1 (Forge).
+
+License: MIT, as declared on the original project's public listings:
+https://www.curseforge.com/minecraft/mc-mods/broglis-plants/license
+https://www.curseforge.com/minecraft/mc-mods/broglis-plants/files/6800760
+https://modrinth.com/mod/broglis-plants
+
+The original Forge JAR retains a conflicting All Rights Reserved mods.toml
+entry. The port follows the public MIT declaration. No separate confirmation
+from the original author has been obtained.
