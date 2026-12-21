@@ -19,7 +19,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.TintedParticleLeavesBlock;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.SaplingBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour.OffsetType;
 import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 import net.minecraft.world.level.material.MapColor;
@@ -38,7 +38,7 @@ public class BroglisPlantsBlocks {
             .mapColor(MapColor.PLANT)
             .noCollision()
             .instabreak()
-            .sound(SoundType.GRASS)
+            .sound(BlockSoundSets.GRASS)
             .offsetType(OffsetType.XZ)
             .pushReaction(PushReaction.POPPED)
       )
@@ -50,22 +50,22 @@ public class BroglisPlantsBlocks {
             .mapColor(MapColor.PLANT)
             .noCollision()
             .instabreak()
-            .sound(SoundType.GRASS)
+            .sound(BlockSoundSets.GRASS)
             .offsetType(OffsetType.XZ)
             .pushReaction(PushReaction.POPPED)
       )
    );
    public static final DeferredHolder<Block, Block> GIANT_LILY = BLOCKS.register(
       "giant_lily",
-      id -> new GiantLily(Properties.of().setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.PLANT).instabreak().sound(SoundType.MUDDY_MANGROVE_ROOTS).pushReaction(PushReaction.POPPED))
+      id -> new GiantLily(Properties.of().setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.PLANT).instabreak().sound(BlockSoundSets.MUDDY_MANGROVE_ROOTS).pushReaction(PushReaction.POPPED))
    );
    public static final DeferredHolder<Block, Block> GIANT_LILY_CORNER = BLOCKS.register(
       "giant_lily_corner",
-      id -> new GiantLilyCorner(Properties.of().setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.PLANT).instabreak().sound(SoundType.MUDDY_MANGROVE_ROOTS).pushReaction(PushReaction.POPPED))
+      id -> new GiantLilyCorner(Properties.of().setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.PLANT).instabreak().sound(BlockSoundSets.MUDDY_MANGROVE_ROOTS).pushReaction(PushReaction.POPPED))
    );
    public static final DeferredHolder<Block, Block> GIANT_LILY_EDGE = BLOCKS.register(
       "giant_lily_edge",
-      id -> new GiantLilyEdge(Properties.of().setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.PLANT).instabreak().sound(SoundType.MUDDY_MANGROVE_ROOTS).pushReaction(PushReaction.POPPED))
+      id -> new GiantLilyEdge(Properties.of().setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.PLANT).instabreak().sound(BlockSoundSets.MUDDY_MANGROVE_ROOTS).pushReaction(PushReaction.POPPED))
    );
    public static final DeferredHolder<Block, Block> PITCHER_PLANT = BLOCKS.register(
       "pitcher_plant",
@@ -74,7 +74,7 @@ public class BroglisPlantsBlocks {
             .mapColor(MapColor.PLANT)
             .noCollision()
             .instabreak()
-            .sound(SoundType.GRASS)
+            .sound(BlockSoundSets.GRASS)
             .offsetType(OffsetType.XZ)
             .pushReaction(PushReaction.POPPED)
       )
@@ -87,7 +87,7 @@ public class BroglisPlantsBlocks {
             .noCollision()
             .speedFactor(0.5F)
             .instabreak()
-            .sound(SoundType.GRASS)
+            .sound(BlockSoundSets.GRASS)
             .offsetType(OffsetType.XZ)
             .pushReaction(PushReaction.POPPED)
       )
@@ -95,23 +95,23 @@ public class BroglisPlantsBlocks {
    public static final DeferredHolder<Block, Block> SEED_BOMB = BLOCKS.register(
       "seed_bomb",
       id -> new SeedBomb(
-         Properties.of().setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.PLANT).noCollision().instabreak().sound(SoundType.LODESTONE).pushReaction(PushReaction.POPPED)
+         Properties.of().setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.PLANT).noCollision().instabreak().sound(BlockSoundSets.LODESTONE).pushReaction(PushReaction.POPPED)
       )
    );
    public static final DeferredHolder<Block, Block> STINKY_FLOWER = BLOCKS.register(
       "stinky_flower",
       id -> new StinkyFlower(
-         Properties.of().setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.PLANT).noCollision().instabreak().sound(SoundType.GRASS).pushReaction(PushReaction.POPPED)
+         Properties.of().setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.PLANT).noCollision().instabreak().sound(BlockSoundSets.GRASS).pushReaction(PushReaction.POPPED)
       )
    );
    public static final DeferredHolder<Block, Block> STEM = BLOCKS.register(
       "stem",
-      id -> new Stem(Properties.of().setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.PLANT).noCollision().instabreak().sound(SoundType.MUDDY_MANGROVE_ROOTS).pushReaction(PushReaction.POPPED))
+      id -> new Stem(Properties.of().setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.PLANT).noCollision().instabreak().sound(BlockSoundSets.MUDDY_MANGROVE_ROOTS).pushReaction(PushReaction.POPPED))
    );
    public static final DeferredHolder<Block, Block> THORN = BLOCKS.register(
       "thorn",
       id -> new Thorn(
-         Properties.of().setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.PLANT).noCollision().instabreak().replaceable().sound(SoundType.LODESTONE).pushReaction(PushReaction.POPPED)
+         Properties.of().setId(ResourceKey.create(Registries.BLOCK, id)).mapColor(MapColor.PLANT).noCollision().instabreak().replaceable().sound(BlockSoundSets.LODESTONE).pushReaction(PushReaction.POPPED)
       )
    );
    public static final DeferredHolder<Block, Block> SANDBOX_SAPLING = BLOCKS.register(

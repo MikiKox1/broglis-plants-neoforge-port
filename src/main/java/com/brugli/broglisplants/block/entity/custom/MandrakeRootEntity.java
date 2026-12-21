@@ -42,7 +42,7 @@ public class MandrakeRootEntity extends BlockEntity implements GeoBlockEntity {
                               this.getBlockPos().getX(),
                               this.getBlockPos().getY(),
                               this.getBlockPos().getZ(),
-                              SoundEvents.GRASS_HIT,
+                              SoundEvents.GRASS.hitSound().orElseThrow().value(),
                               SoundSource.BLOCKS,
                               0.5F,
                               1.0F,

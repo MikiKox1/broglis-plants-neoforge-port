@@ -6,8 +6,6 @@ import net.minecraft.client.particle.SpriteSet;
 import net.minecraft.client.particle.SingleQuadParticle;
 import net.minecraft.core.particles.SimpleParticleType;
 import net.minecraft.util.RandomSource;
-import net.neoforged.api.distmarker.Dist;
-import net.neoforged.api.distmarker.OnlyIn;
 
 public class StinkyFlowerPuffParticle extends SingleQuadParticle {
    StinkyFlowerPuffParticle(ClientLevel pLevel, double pX, double pY, double pZ, double pXSpeed, double pYSpeed, double pZSpeed, boolean pSignal, SpriteSet sprites) {
@@ -49,7 +47,6 @@ public class StinkyFlowerPuffParticle extends SingleQuadParticle {
       return Layer.TRANSLUCENT;
    }
 
-   @OnlyIn(Dist.CLIENT)
    public static class Provider implements ParticleProvider<SimpleParticleType> {
       private final SpriteSet sprites;
 

@@ -37,7 +37,7 @@ public class PrimedSeedBomb extends Entity implements TraceableEntity {
       this.setPos(pX, pY, pZ);
       double d0 = pLevel.getRandom().nextDouble() * (float) (Math.PI * 2);
       this.setDeltaMovement(-Math.sin(d0) * 0.02, 0.2F, -Math.cos(d0) * 0.02);
-      this.setFuse(80);
+      this.setFuse(DEFAULT_FUSE_TIME);
       this.xo = pX;
       this.yo = pY;
       this.zo = pZ;
@@ -46,7 +46,7 @@ public class PrimedSeedBomb extends Entity implements TraceableEntity {
 
    @Override
    protected void defineSynchedData(SynchedEntityData.Builder builder) {
-      builder.define(DATA_FUSE_ID, 80);
+      builder.define(DATA_FUSE_ID, DEFAULT_FUSE_TIME);
    }
 
    protected MovementEmission getMovementEmission() {

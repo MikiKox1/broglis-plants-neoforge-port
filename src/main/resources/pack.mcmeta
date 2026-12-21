@@ -2,11 +2,11 @@
   "pack": {
     "description": "Broglis Plants \u2014 original content by Brogli, unofficial NeoForge port by MikiKox1",
     "min_format": [
-      97,
-      1
+      104,
+      0
     ],
     "max_format": [
-      121,
+      129,
       0
     ]
   }

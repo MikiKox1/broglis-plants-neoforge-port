@@ -3,7 +3,6 @@ package com.brugli.broglisplants.block.custom;
 import com.brugli.broglisplants.block.BroglisPlantsBlocks;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.util.Mth;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
@@ -91,7 +90,7 @@ public class Thorn extends HorizontalDirectionalBlock {
       if (pEntity instanceof Player player || pEntity instanceof Monster var6) {
          ((LivingEntity)pEntity).addEffect(new MobEffectInstance(MobEffects.POISON, 101, 0, true, true));
          if (pLevel instanceof net.minecraft.server.level.ServerLevel serverLevel) pEntity.hurtServer(serverLevel, pEntity.damageSources().cactus(), 0.5F);
-         float f1 = Mth.clamp(((LivingEntity)pEntity).getSpeed() * 1.65F, 0.2F, 2.0F);
+         float f1 = Math.clamp(((LivingEntity)pEntity).getSpeed() * 1.65F, 0.2F, 2.0F);
          Vec3 vec3 = pEntity.position();
          Vec3 pokeDirection = new Vec3(pPos.getX() - vec3.x(), 0.0, pPos.getZ() - vec3.z()).normalize();
          ((LivingEntity)pEntity).knockback(f1, pokeDirection.x(), pokeDirection.z() * 2.0, pEntity.damageSources().cactus(), 0.5F);

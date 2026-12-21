@@ -7,7 +7,7 @@ import net.minecraft.util.random.WeightedList;
 import net.minecraft.world.level.block.grower.TreeGrower;
 
 public final class SandboxTreeGrower {
-    public static final TreeGrower INSTANCE = new TreeGrower("broglisplants:sandbox_tree",
+    public static final TreeGrower INSTANCE = new TreeGrower(
         WeightedList.of(ResourceKey.create(Registries.FEATURE, Identifier.parse("broglisplants:sandbox_tree"))),
         WeightedList.of(), WeightedList.of(), null);
     private SandboxTreeGrower() {}

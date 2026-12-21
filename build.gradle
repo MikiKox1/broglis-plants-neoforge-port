@@ -26,8 +26,8 @@ neoForge {
     mods { broglisplants { sourceSet(sourceSets.main) } }
 }
 dependencies {
-    implementation "com.geckolib:geckolib-neoforge-26.3:${project.geckolib_version}"
-    interfaceInjectionData "com.geckolib:geckolib-neoforge-26.3:${project.geckolib_version}"
+    implementation "com.geckolib:geckolib-neoforge-${project.minecraft_version}:${project.geckolib_version}"
+    interfaceInjectionData "com.geckolib:geckolib-neoforge-${project.minecraft_version}:${project.geckolib_version}"
 }
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'

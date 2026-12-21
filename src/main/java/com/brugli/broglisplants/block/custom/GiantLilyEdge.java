@@ -23,7 +23,6 @@ import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 import net.minecraft.world.level.block.state.StateDefinition.Builder;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.block.state.properties.Property;
-import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.shapes.CollisionContext;
@@ -103,7 +102,7 @@ public class GiantLilyEdge extends HorizontalDirectionalBlock implements LiquidB
    }
 
    @Override
-   public boolean canPlaceLiquid(net.minecraft.world.entity.LivingEntity player, BlockGetter pLevel, BlockPos pPos, BlockState pState, Fluid pFluid) {
+   public boolean canPlaceLiquid(net.minecraft.world.entity.LivingEntity player, BlockGetter pLevel, BlockPos pPos, BlockState pState, FluidState pFluid) {
       return false;
    }
 
@@ -130,7 +129,7 @@ public class GiantLilyEdge extends HorizontalDirectionalBlock implements LiquidB
 
    @Override
    public FluidState getFluidState(BlockState pState) {
-      return Fluids.WATER.getSource(false);
+      return Fluids.WATER.getSource();
    }
 
    @Override

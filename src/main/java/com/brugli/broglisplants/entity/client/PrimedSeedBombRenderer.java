@@ -14,7 +14,6 @@ import net.minecraft.client.renderer.entity.EntityRendererProvider.Context;
 import net.minecraft.client.renderer.entity.state.EntityRenderState;
 import net.minecraft.client.renderer.state.level.CameraRenderState;
 import net.minecraft.client.renderer.texture.OverlayTexture;
-import net.minecraft.util.Mth;
 
 public class PrimedSeedBombRenderer extends EntityRenderer<PrimedSeedBomb, PrimedSeedBombRenderer.SeedBombRenderState> {
    private static final BlockDisplayContext BLOCK_DISPLAY_CONTEXT = BlockDisplayContext.create();
@@ -46,7 +45,7 @@ public class PrimedSeedBombRenderer extends EntityRenderer<PrimedSeedBomb, Prime
       pPoseStack.translate(0.0F, 0.5F, 0.0F);
       if (state.fuseRemainingInTicks < 10.0F) {
          float f = 1.0F - state.fuseRemainingInTicks / 10.0F;
-         f = Mth.clamp(f, 0.0F, 1.0F);
+         f = Math.clamp(f, 0.0F, 1.0F);
          f *= f;
          f *= f;
          float f1 = 1.0F + f * 0.3F;

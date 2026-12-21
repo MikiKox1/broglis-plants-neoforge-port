@@ -11,6 +11,7 @@ Discover unusual plants in Minecraft, from snapping flytraps and carnivorous pit
 | **1.21.1** | **1.2** | 21.1.150 | 21 | 4.9.6 | [Source](https://github.com/MikiKox1/broglis-plants-neoforge-port/tree/minecraft/1.21.1) · [Release](https://github.com/MikiKox1/broglis-plants-neoforge-port/releases/tag/v1.2-mc1.21.1-neoforge) |
 | **26.1.2** | **1.2** | 26.1.2.100 | 25 | 5.5.3 | [Source](https://github.com/MikiKox1/broglis-plants-neoforge-port/tree/minecraft/26.1.2) · [Release](https://github.com/MikiKox1/broglis-plants-neoforge-port/releases/tag/v1.2-mc26.1.2-neoforge) |
 | **26.3** | **1.2** | 26.3.0.76 | 25 | 5.5.7 | [Source](https://github.com/MikiKox1/broglis-plants-neoforge-port/tree/minecraft/26.3) · [Release](https://github.com/MikiKox1/broglis-plants-neoforge-port/releases/tag/v1.2-mc26.3-neoforge) |
+| **26.4.1** | **1.2** | 26.4.1.0-beta | 25 | 5.6 | [Source](https://github.com/MikiKox1/broglis-plants-neoforge-port/tree/minecraft/26.4.1) · [Release](https://github.com/MikiKox1/broglis-plants-neoforge-port/releases/tag/v1.2-mc26.4.1-neoforge) |
 
 Install GeckoLib 4.x for Minecraft 1.21.1 or 5.x for Minecraft 26.x, matching your NeoForge version. Do not combine this port with the original Forge mod.
 
@@ -29,11 +30,11 @@ The original mod ID and content are preserved. Compatible modded Overworld biome
 
 ## Changelogs
 
-[1.21.1](CHANGELOG-1.21.1.md) · [26.1.2](CHANGELOG-26.1.2.md) · [26.3](CHANGELOG-26.3.md)
+[1.21.1](CHANGELOG-1.21.1.md) · [26.1.2](CHANGELOG-26.1.2.md) · [26.3](CHANGELOG-26.3.md) · [26.4.1](CHANGELOG-26.4.1.md)
 
 ## Build from source
 
-This branch targets Minecraft **26.3**. Use **Java 25** and run:
+This branch targets Minecraft **26.4.1**. Use **Java 25** and run:
 
 ```sh
 ./gradlew build
