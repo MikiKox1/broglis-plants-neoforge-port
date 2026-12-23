@@ -26,7 +26,7 @@ Install GeckoLib 4.x for Minecraft 1.21.1 or 5.x for Minecraft 26.x, matching yo
 
 ## Compatibility
 
-The original mod ID and content are preserved. Compatible modded Overworld biomes can generate plants through eight configurable habitat tags, while vegetation support follows the target Minecraft and NeoForge substrate APIs. No additional biome mod is required. World generation applies to new chunks.
+The original mod ID and content are preserved. Eight configurable habitat tags allow plants to generate in compatible modded Overworld biomes and soils. No additional biome mod is required. Plants generate in new chunks.
 
 ## Changelogs
 

@@ -4,13 +4,13 @@
 
 Initial release.
 
-- **NeoForge port:** Migrated the original Forge 1.20.1 mod to Minecraft 26.4.1, preserving the `broglisplants` mod ID, original content, recipes, sounds and animations.
-- **Plants and gameplay:** Flytraps, sundews, pitfall plants, mandrakes, stinky flowers, sandbox trees, carved totems and giant lily pads retain their original behaviors.
-- **Modded biomes:** Eight configurable biome tags extend plant generation to compatible swamp, jungle and spooky Overworld biomes without requiring a specific biome mod. The original vanilla habitats are preserved.
-- **GeckoLib 5:** Adapted animations, models, entity and block entity renderers, particles and native item definitions to Minecraft 26.4.1.
-- **World generation:** Native count, offset and air placements preserve the original flower patch distribution; modded vegetation substrates are supported.
-- **Block interactions:** Preserved axe carving of sandbox logs and totems, and fuel values through native item components.
-- **Client and server:** Adapted registries, entity data, block entities, loot tables and gameplay interactions to the target version.
+- Ported Broglis Plants 1.2 from Forge 1.20.1 to Minecraft 26.4.1 on NeoForge, keeping the `broglisplants` mod ID, content, recipes, sounds and animations.
+- Kept the original behavior of flytraps, sundews, pitfall plants, mandrakes, stinky flowers, sandbox trees, carved totems and giant lily pads.
+- Added eight configurable habitat tags for compatible modded swamp, jungle and spooky Overworld biomes. Vanilla habitats are unchanged and no biome mod is required.
+- Adapted animations, models, entity and block entity rendering, particles and item definitions to GeckoLib 5 and Minecraft 26.4.1.
+- Native count, offset and air placements preserve flower patch distribution and support modded soils.
+- Kept axe carving of sandbox logs and totems, and fuel values through native item components.
+- Adapted registries, entity data, block entities, loot tables and gameplay interactions for client and server.
 
 ### Requirements
 

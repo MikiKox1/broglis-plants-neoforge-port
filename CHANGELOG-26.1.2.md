@@ -4,12 +4,12 @@
 
 Initial release.
 
-- **NeoForge port:** Migrated the original Forge 1.20.1 mod to Minecraft 26.1.2, preserving the `broglisplants` mod ID, original content, recipes, sounds and animations.
-- **Plants and gameplay:** Flytraps, sundews, pitfall plants, mandrakes, stinky flowers, sandbox trees, carved totems and giant lily pads retain their original behaviors.
-- **Modded biomes:** Eight configurable biome tags extend plant generation to compatible swamp, jungle and spooky Overworld biomes without requiring a specific biome mod. The original vanilla habitats are preserved.
-- **GeckoLib 5:** Adapted animations, models, entity and block-entity render states, particles and native item definitions to Minecraft 26.1.2.
-- **World generation:** Native feature selectors and placements preserve the original 96 flower patch attempts and placement distribution. Added support for vegetation-substrate tags and NeoForge's plant-support hook.
-- **Client and server:** Adapted registries, entity data, block entities and gameplay interactions to the target version.
+- Ported Broglis Plants 1.2 from Forge 1.20.1 to Minecraft 26.1.2 on NeoForge, keeping the `broglisplants` mod ID, content, recipes, sounds and animations.
+- Kept the original behavior of flytraps, sundews, pitfall plants, mandrakes, stinky flowers, sandbox trees, carved totems and giant lily pads.
+- Added eight configurable habitat tags for compatible modded swamp, jungle and spooky Overworld biomes. Vanilla habitats are unchanged and no biome mod is required.
+- Adapted animations, models, entity and block entity rendering, particles and item definitions to GeckoLib 5 and Minecraft 26.1.2.
+- Kept the original 96 flower patch attempts and placement distribution using native feature selectors and placements. Added support for vegetation-substrate tags and NeoForge's plant-support hook.
+- Adapted registries, entity data, block entities and gameplay interactions for client and server.
 
 ### Requirements
 
